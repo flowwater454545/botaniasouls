@@ -36,7 +36,7 @@ public class SpawnerGui extends GuiContainer {
 
     @Override
     protected void drawGuiContainerForegroundLayer(int mouseX, int mouseY) {
-        fontRenderer.drawString(I18n.format(container.tile.getBlockType().getUnlocalizedName() + ".name"), 8, 6, 0x404040);
+        fontRenderer.drawString(I18n.format(container.tile.getBlockType().getTranslationKey() + ".name"), 8, 6, 0x404040);
         fontRenderer.drawString(I18n.format("gui.botaniasouls.mana", container.tile.mana), 8, 61, 0x404040);
     }
 }

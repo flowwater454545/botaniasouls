@@ -17,7 +17,7 @@ public class AdvancedSpawnerBlock extends Block {
         super(Material.IRON);
         this.multiplier = multiplier;
         setRegistryName(BotaniaSouls.MODID, name);
-        setUnlocalizedName(BotaniaSouls.MODID + "." + name);
+        setTranslationKey(BotaniaSouls.MODID + "." + name);
         setCreativeTab(BotaniaSouls.TAB);
         setHardness(5.0F);
         setResistance(20.0F);

@@ -17,7 +17,7 @@ public class SoulSpawnerBlock extends Block {
     public SoulSpawnerBlock() {
         super(Material.IRON);
         setRegistryName(BotaniaSouls.MODID, "soul_spawner");
-        setUnlocalizedName(BotaniaSouls.MODID + ".soul_spawner");
+        setTranslationKey(BotaniaSouls.MODID + ".soul_spawner");
         setCreativeTab(BotaniaSouls.TAB);
         setHardness(3.0F);
         setResistance(10.0F);

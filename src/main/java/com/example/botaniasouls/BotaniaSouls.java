@@ -34,7 +34,7 @@ public class BotaniaSouls {
 
     public static final CreativeTabs TAB = new CreativeTabs(MODID) {
         @Override
-        public ItemStack getTabIconItem() {
+        public ItemStack createIcon() {
             return SoulItem.create("minecraft:ender_dragon");
         }
     };
@@ -87,7 +87,7 @@ public class BotaniaSouls {
 
     private static <T extends Item> T setup(T item, String name) {
         item.setRegistryName(MODID, name);
-        item.setUnlocalizedName(MODID + "." + name);
+        item.setTranslationKey(MODID + "." + name);
         item.setCreativeTab(TAB);
         return item;
     }
