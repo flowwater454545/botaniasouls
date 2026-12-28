@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DHD",
+  "ASA",
+  "DHD"
+ ],
+ "key": {
+  "D": {
+   "item": "draconicevolution:draconium_block",
+   "data": 0
+  },
+  "H": {
+   "item": "draconicevolution:dragon_heart",
+   "data": 0
+  },
+  "A": {
+   "item": "draconicevolution:draconic_ingot",
+   "data": 0
+  },
+  "S": {
+   "type": "minecraft:item_nbt",
+   "item": "botaniasouls:soul",
+   "data": 0,
+   "nbt": "{Entity:\"minecraft:ender_dragon\"}"
+  }
+ },
+ "result": {
+  "item": "botaniasouls:awakened_dragon_soul"
+ }
+}

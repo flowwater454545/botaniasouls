@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "THT",
+  "SDS",
+  "THT"
+ ],
+ "key": {
+  "T": {
+   "item": "botania:manaresource",
+   "data": 4
+  },
+  "H": {
+   "item": "draconicevolution:dragon_heart",
+   "data": 0
+  },
+  "S": {
+   "item": "botaniasouls:soul_spawner",
+   "data": 0
+  },
+  "D": {
+   "item": "botania:manaresource",
+   "data": 2
+  }
+ },
+ "result": {
+  "item": "botaniasouls:advanced_spawner"
+ }
+}

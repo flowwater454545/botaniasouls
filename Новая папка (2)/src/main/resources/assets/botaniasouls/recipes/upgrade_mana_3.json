@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MHM",
+  "RCR",
+  "MHM"
+ ],
+ "key": {
+  "M": {
+   "item": "draconicevolution:chaos_shard",
+   "data": 0
+  },
+  "H": {
+   "item": "botaniasouls:chaos_dragon_heart",
+   "data": 0
+  },
+  "R": {
+   "item": "botaniasouls:chaos_ingot",
+   "data": 0
+  },
+  "C": {
+   "item": "botaniasouls:upgrade_mana_2",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:upgrade_mana_3"
+ }
+}

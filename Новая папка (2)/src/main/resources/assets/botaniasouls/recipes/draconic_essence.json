@@ -1,0 +1,44 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "draconicevolution:draconium_dust",
+   "data": 0
+  },
+  {
+   "item": "draconicevolution:dragon_heart",
+   "data": 0
+  },
+  {
+   "item": "botaniasouls:awakened_dragon_heart",
+   "data": 0
+  },
+  {
+   "item": "draconicevolution:draconic_ingot",
+   "data": 0
+  },
+  {
+   "item": "draconicevolution:draconic_block",
+   "data": 0
+  },
+  {
+   "item": "botaniasouls:chaos_dragon_heart",
+   "data": 0
+  },
+  {
+   "item": "draconicevolution:chaos_shard",
+   "data": 0
+  },
+  {
+   "item": "botaniasouls:chaos_ingot",
+   "data": 0
+  },
+  {
+   "item": "minecraft:nether_star",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "botaniasouls:draconic_essence"
+ }
+}

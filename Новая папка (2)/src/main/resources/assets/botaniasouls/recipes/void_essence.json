@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "botaniasouls:void_heart",
+   "data": 0
+  },
+  {
+   "item": "botaniasouls:void_shard",
+   "data": 0
+  },
+  {
+   "item": "botaniasouls:void_ingot",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "botaniasouls:void_essence"
+ }
+}
