@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IHI",
+  "CSC",
+  "IHI"
+ ],
+ "key": {
+  "I": {
+   "item": "draconicevolution:draconic_ingot",
+   "data": 0
+  },
+  "H": {
+   "item": "botaniasouls:awakened_dragon_heart",
+   "data": 0
+  },
+  "C": {
+   "item": "draconicevolution:chaos_shard",
+   "data": 0
+  },
+  "S": {
+   "item": "botaniasouls:awakened_dragon_soul",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:chaos_dragon_soul"
+ }
+}

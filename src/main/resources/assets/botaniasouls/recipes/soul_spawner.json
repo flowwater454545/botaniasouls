@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MBM",
+  "BDB",
+  "MBM"
+ ],
+ "key": {
+  "M": {
+   "item": "botania:manaresource",
+   "data": 0
+  },
+  "B": {
+   "item": "minecraft:iron_bars",
+   "data": 0
+  },
+  "D": {
+   "item": "botania:manaresource",
+   "data": 2
+  }
+ },
+ "result": {
+  "item": "botaniasouls:soul_spawner"
+ }
+}

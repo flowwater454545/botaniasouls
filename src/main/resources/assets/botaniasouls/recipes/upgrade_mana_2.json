@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MHM",
+  "RCR",
+  "MHM"
+ ],
+ "key": {
+  "M": {
+   "item": "botania:manaresource",
+   "data": 4
+  },
+  "H": {
+   "item": "botaniasouls:awakened_dragon_heart",
+   "data": 0
+  },
+  "R": {
+   "item": "draconicevolution:draconic_ingot",
+   "data": 0
+  },
+  "C": {
+   "item": "botaniasouls:upgrade_mana_1",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:upgrade_mana_2"
+ }
+}

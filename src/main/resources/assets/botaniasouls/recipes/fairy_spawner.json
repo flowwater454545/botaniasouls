@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "EPE",
+  "DAD",
+  "CGC"
+ ],
+ "key": {
+  "E": {
+   "item": "botania:manaresource",
+   "data": 7
+  },
+  "P": {
+   "item": "botania:manaresource",
+   "data": 8
+  },
+  "G": {
+   "item": "botania:manaresource",
+   "data": 9
+  },
+  "D": {
+   "item": "draconicevolution:draconic_ingot",
+   "data": 0
+  },
+  "C": {
+   "item": "avaritia:resource",
+   "data": 1
+  },
+  "A": {
+   "item": "botaniasouls:advanced_spawner",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:fairy_spawner"
+ }
+}

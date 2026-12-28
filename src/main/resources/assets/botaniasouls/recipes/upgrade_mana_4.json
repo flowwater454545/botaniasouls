@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MHM",
+  "RCR",
+  "MHM"
+ ],
+ "key": {
+  "M": {
+   "item": "botaniasouls:void_ingot",
+   "data": 0
+  },
+  "H": {
+   "item": "botaniasouls:void_heart",
+   "data": 0
+  },
+  "R": {
+   "item": "botaniasouls:infinity_shard",
+   "data": 0
+  },
+  "C": {
+   "item": "botaniasouls:upgrade_mana_3",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:upgrade_mana_4"
+ }
+}

@@ -1,0 +1,37 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath group: 'net.minecraftforge.gradle', name: 'ForgeGradle', version: '5.1.+', changing: true
+    }
+}
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'java'
+
+version = '2.2.0'
+group = 'com.example.botaniasouls'
+archivesBaseName = 'botaniasouls-1.12.2'
+java.toolchain.languageVersion = JavaLanguageVersion.of(8)
+
+minecraft {
+    mappings channel: 'stable', version: '39-1.12'
+}
+
+repositories {
+    maven { url = 'https://dvs1.progwml6.com/files/maven' }
+    maven { url = 'https://modmaven.dev' }
+}
+
+// Copies of the two Botania interfaces, used only to compile. They are not put into the jar.
+sourceSets { api }
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+    compileOnly sourceSets.api.output
+    compileOnly fg.deobf('mezz.jei:jei_1.12.2:4.16.1.302')
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar.finalizedBy('reobfJar')

@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MHM",
+  "RCR",
+  "MHM"
+ ],
+ "key": {
+  "M": {
+   "item": "botania:manaresource",
+   "data": 0
+  },
+  "H": {
+   "item": "draconicevolution:dragon_heart",
+   "data": 0
+  },
+  "R": {
+   "item": "draconicevolution:draconium_dust",
+   "data": 0
+  },
+  "C": {
+   "item": "minecraft:redstone_block",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:upgrade_speed_1"
+ }
+}

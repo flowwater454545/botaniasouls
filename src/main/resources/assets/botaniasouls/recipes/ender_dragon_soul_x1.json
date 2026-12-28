@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SS",
+  "SS"
+ ],
+ "key": {
+  "S": {
+   "type": "minecraft:item_nbt",
+   "item": "botaniasouls:soul",
+   "data": 0,
+   "nbt": "{Entity:\"minecraft:ender_dragon\"}"
+  }
+ },
+ "result": {
+  "item": "botaniasouls:ender_dragon_soul_x1"
+ }
+}

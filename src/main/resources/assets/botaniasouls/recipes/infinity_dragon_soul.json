@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BEB",
+  "ISV",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "avaritia:block_resource",
+   "data": 1
+  },
+  "E": {
+   "item": "botaniasouls:draconic_essence",
+   "data": 0
+  },
+  "I": {
+   "item": "avaritia:resource",
+   "data": 6
+  },
+  "S": {
+   "item": "botaniasouls:void_dragon_soul",
+   "data": 0
+  },
+  "V": {
+   "item": "botaniasouls:void_essence",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "botaniasouls:infinity_dragon_soul"
+ }
+}
